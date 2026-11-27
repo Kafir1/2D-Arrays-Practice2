@@ -25,17 +25,17 @@ public class Main {
         System.out.println();
         System.out.println("Sum of values greater than zero: " + sum);
 
-//        System.out.println();
-//        System.out.println("TASK 3");
-//        System.out.print("Enter 8 integers: ");
-//        int[] nums3 = new int[8];
-//        int count = 0;
-//        for (int i = 0; i < nums3.length; i++) {
-//            nums3[i] = inp.nextInt();
-//            if (10 <= nums3[i] && nums3[i] <= 20)
-//                count++;
-//        }
-//        System.out.println("Count: " + count);
+        System.out.println();
+        System.out.println("TASK 3");
+        System.out.print("Enter 8 integers: ");
+        int[] nums3 = new int[8];
+        int count = 0;
+        for (int i = 0; i < nums3.length; i++) {
+            nums3[i] = inp.nextInt();
+            if (10 <= nums3[i] && nums3[i] <= 20)
+                count++;
+        }
+        System.out.println("Count: " + count);
 
         System.out.println();
         System.out.println("TASK 4");
@@ -104,21 +104,21 @@ public class Main {
         }
         System.out.println();
 
-//        System.out.println();
-//        System.out.println("TASK 8");
-//        int[] temps = new int[7];
-//        System.out.print("Enter 7 daily temperatures: ");
-//        double avg = 0;
-//        for (int i = 0; i < temps.length; i++) {
-//            temps[i] = inp.nextInt();
-//            avg += temps[i] / 7;
-//        }
-//        int above = 0;
-//        for (int day : temps) {
-//            if (day > avg)
-//                above++;
-//        }
-//        System.out.println("Average: " + avg + "; above: " + above);
+        System.out.println();
+        System.out.println("TASK 8");
+        int[] temps = new int[7];
+        System.out.print("Enter 7 daily temperatures: ");
+        double avg = 0;
+        for (int i = 0; i < temps.length; i++) {
+            temps[i] = inp.nextInt();
+            avg += temps[i] / 7;
+        }
+        int above = 0;
+        for (int day : temps) {
+            if (day > avg)
+                above++;
+        }
+        System.out.println("Average: " + avg + "; above: " + above);
 
         System.out.println();
         System.out.println("TASK 9");
